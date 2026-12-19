@@ -1,0 +1,151 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" href="imagens/logo-Programa.png">
+
+    <title>BoostWin - Deixe seu PC voar!</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #0B1729;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 20px;
+            background: #14243B;
+            border-bottom: 1px solid #2563EB;
+        }
+
+        header img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #60A5FA;
+            font-size: 28px;
+        }
+
+        nav {
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #60A5FA;
+        }
+
+        .caixa {
+            background: #14243B;
+            border: 1px solid #2563EB;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px auto;
+            max-width: 700px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #2563EB;
+            color: white;
+            padding: 13px 22px;
+            border: 1px solid #60A5FA;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .download-btn:hover {
+            background: #1D4ED8;
+        }
+
+        footer {
+            padding: 20px;
+            color: #9CAFC8;
+        }
+
+        @media (max-width: 500px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .caixa {
+                margin: 20px 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="imagens/logo-Programa.png" alt="Logo BoostWin">
+        <h1>BoostWin™</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="downloads.html">Downloads</a>
+        <a href="sobre.html">Sobre</a>
+    </nav>
+
+    <main>
+
+        <div class="caixa">
+            <h1>Conheça o BoostWin™!</h1>
+            <p>Seu computador merece mais desempenho e controle.</p>
+        </div>
+
+        <div class="caixa">
+            <h2>BoostWin 1.4</h2>
+            <p>Diagnóstico e recomendações para seu computador.</p>
+
+            <br>
+
+            <a class="download-btn"
+               href="downloads/BoostWin-Setup.exe"
+               download>
+                Baixar BoostWin 1.4
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        BoostWin Team
+    </footer>
+
+</body>
+</html>
+```
