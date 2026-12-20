@@ -10,7 +10,9 @@
     <title>BoostWin™ | Deixe seu PC voar!</title>
 
     <style>
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
 
         body {
             margin: 0;
@@ -42,7 +44,9 @@
             font-size: 28px;
         }
 
-        nav { padding: 15px; }
+        nav {
+            padding: 15px;
+        }
 
         nav a {
             color: white;
@@ -51,7 +55,9 @@
             font-weight: bold;
         }
 
-        nav a:hover { color: #60A5FA; }
+        nav a:hover {
+            color: #60A5FA;
+        }
 
         .caixa {
             background: #14243B;
@@ -62,9 +68,13 @@
             max-width: 750px;
         }
 
-        .caixa h2 { color: #60A5FA; }
+        .caixa h2 {
+            color: #60A5FA;
+        }
 
-        .caixa p { line-height: 1.7; }
+        .caixa p {
+            line-height: 1.7;
+        }
 
         .botao {
             display: inline-block;
@@ -78,11 +88,50 @@
             transition: 0.2s;
         }
 
-        .botao:hover { background: #1D4ED8; }
+        .botao:hover {
+            background: #1D4ED8;
+        }
 
         .aviso {
             color: #9CAFC8;
             font-size: 14px;
+        }
+
+        /* SEÇÃO PIX */
+
+        .pix-container {
+            background: #14243B;
+            border: 1px solid #2563EB;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+            margin: 25px auto;
+            max-width: 750px;
+        }
+
+        .pix-container h2 {
+            color: #60A5FA;
+        }
+
+        .pix-container p {
+            line-height: 1.7;
+        }
+
+        .pix-button {
+            display: inline-block;
+            background: #820AD1;
+            color: white;
+            padding: 14px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 12px;
+            transition: 0.2s;
+        }
+
+        .pix-button:hover {
+            background: #6900AA;
         }
 
         footer {
@@ -91,47 +140,27 @@
         }
 
         @media (max-width: 500px) {
-            header h1 { font-size: 23px; }
+            header h1 {
+                font-size: 23px;
+            }
 
             nav a {
                 display: inline-block;
                 margin: 8px;
             }
 
-            .caixa { margin: 20px 12px; }
+            .caixa,
+            .pix-container {
+                margin: 20px 12px;
+            }
         }
-        
-.pix-container {
-    background: #171717;
-    padding: 25px;
-    border-radius: 15px;
-    text-align: center;
-    color: white;
-    margin: 20px 0;
-}
-
-.pix-button {
-    display: inline-block;
-    background: #820ad1;
-    color: white;
-    padding: 14px 22px;
-    border-radius: 10px;
-    text-decoration: none;
-    font-weight: bold;
-    margin-top: 12px;
-}
-
-.pix-button:hover {
-    background: #6900aa;
-}
-
     </style>
 </head>
 
 <body>
 
 <header>
-    <img src="Logo-Principal.png""alt="Logo BoostWin">
+    <img src="Logo-Principal.png" alt="Logo BoostWin">
     <h1>BoostWin™</h1>
 </header>
 
@@ -200,25 +229,33 @@
             Visitar GitHub
         </a>
     </div>
-    
-<section class="pix-container">
-    <h2>☕ Apoie o BoostWin</h2>
 
-    <p>
-        Gostou do projeto?
-        Ajude a manter o desenvolvimento!
-    </p>
+    <!-- CONTRIBUIÇÃO PIX -->
 
-    <a
-        href="https://nubank.com.br/cobrar/658ri4/6b285d28-67b1-4881-b314-09a334e648c2"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="pix-button"
-    >
-        Contribuir com R$ 5,00 via Pix
-    </a>
-</section>
+    <section class="pix-container">
 
+        <h2>☕ Apoie o BoostWin</h2>
+
+        <p>
+            Gostou do projeto?
+            Ajude a manter o desenvolvimento!
+        </p>
+
+        <p class="aviso">
+            Contribuição voluntária de R$ 5,00.
+        </p>
+
+        <a
+            href="https://nubank.com.br/cobrar/658ri4/6b285d28-67b1-4881-b314-09a334e648c2"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pix-button">
+
+            Contribuir com R$ 5,00 via Pix
+
+        </a>
+
+    </section>
 
 </main>
 
@@ -230,4 +267,3 @@
 
 </body>
 </html>
-```
