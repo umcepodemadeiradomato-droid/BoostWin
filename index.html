@@ -1,19 +1,16 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Ícone da aba do navegador -->
-   <link rel="icon" type="image/png" href="logo-Programa.png">
+    <link rel="icon" type="image/png" href="logo-Programa.png">
 
-    <title>BoostWin™ - Downloads</title>
+    <title>BoostWin™ | Deixe seu PC voar!</title>
 
     <style>
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
 
         body {
             margin: 0;
@@ -45,9 +42,7 @@
             font-size: 28px;
         }
 
-        nav {
-            padding: 15px;
-        }
+        nav { padding: 15px; }
 
         nav a {
             color: white;
@@ -56,9 +51,7 @@
             font-weight: bold;
         }
 
-        nav a:hover {
-            color: #60A5FA;
-        }
+        nav a:hover { color: #60A5FA; }
 
         .caixa {
             background: #14243B;
@@ -66,10 +59,14 @@
             border-radius: 12px;
             padding: 25px;
             margin: 25px auto;
-            max-width: 700px;
+            max-width: 750px;
         }
 
-        .download-btn {
+        .caixa h2 { color: #60A5FA; }
+
+        .caixa p { line-height: 1.7; }
+
+        .botao {
             display: inline-block;
             background: #2563EB;
             color: white;
@@ -81,8 +78,11 @@
             transition: 0.2s;
         }
 
-        .download-btn:hover {
-            background: #1D4ED8;
+        .botao:hover { background: #1D4ED8; }
+
+        .aviso {
+            color: #9CAFC8;
+            font-size: 14px;
         }
 
         footer {
@@ -91,60 +91,99 @@
         }
 
         @media (max-width: 500px) {
-            header h1 {
-                font-size: 23px;
-            }
+            header h1 { font-size: 23px; }
 
             nav a {
                 display: inline-block;
                 margin: 8px;
             }
 
-            .caixa {
-                margin: 20px 12px;
-            }
+            .caixa { margin: 20px 12px; }
         }
     </style>
 </head>
 
 <body>
 
-    <header>
-       <img src="logo-Programa.png" alt="Logo BoostWin">
-        <h1>BoostWin™</h1>
-    </header>
+<header>
+    <img src="logo-Programa.png" alt="Logo BoostWin">
+    <h1>BoostWin™</h1>
+</header>
 
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="downloads.html">Downloads</a>
-        <a href="sobre.html">Sobre</a>
-    </nav>
+<nav>
+    <a href="index.html">Início</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="sobre.html">Sobre</a>
+</nav>
 
-    <main>
+<main>
 
-        <div class="caixa">
-            <h1>Central de Downloads</h1>
-            <p>Seu computador merece mais desempenho e controle.</p>
-        </div>
+    <div class="caixa">
+        <h1>Deixe seu PC voar!</h1>
 
-        <div class="caixa">
-            <h2>BoostWin 1.5</h2>
-            <p>Diagnóstico e ferramentas para seu computador.</p>
+        <p>
+            Ferramentas de diagnóstico, limpeza e gerenciamento
+            do Windows reunidas em um só lugar.
+        </p>
 
-            <br>
+        <a class="botao" href="downloads.html">
+            Conhecer o BoostWin
+        </a>
+    </div>
 
-            <a class="download-btn"
-               href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases/download/v1.5.0/BoostWin_1_5.exe">
-                Baixar BoostWin 1.5
-            </a>
-        </div>
+    <div class="caixa">
+        <h2>🚀 BoostWin 1.6</h2>
 
-    </main>
+        <p>
+            Uma nova evolução está chegando!
+        </p>
 
-    <footer>
-        BoostWin Team
-        <p>Feito no Brasil 🇧🇷</p>
-    </footer>
+        <p>
+            A versão 1.6 traz o modo de otimização automática,
+            que analisa informações do computador e seleciona
+            ajustes compatíveis para ajudar na manutenção
+            do sistema.
+        </p>
+
+        <p class="aviso">
+            Nova versão em preparação.
+        </p>
+    </div>
+
+    <div class="caixa">
+        <h2>O que o BoostWin oferece?</h2>
+
+        <p>🖥 Diagnóstico do computador</p>
+        <p>⚡ Gerenciamento de energia</p>
+        <p>🧹 Limpeza de arquivos temporários</p>
+        <p>🛡 Ferramentas de segurança do Windows</p>
+        <p>🚀 Otimização automática</p>
+    </div>
+
+    <div class="caixa">
+        <h2>Desenvolvido para Windows</h2>
+
+        <p>
+            Um projeto independente criado para reunir
+            ferramentas úteis em uma interface simples.
+        </p>
+
+        <a class="botao"
+           href="https://github.com/umcepodemadeiradomato-droid/BoostWin"
+           target="_blank"
+           rel="noopener noreferrer">
+            Visitar GitHub
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <p>BoostWin Team</p>
+    <p>Feito no Brasil 🇧🇷</p>
+    <p>© 2026 BoostWin™</p>
+</footer>
 
 </body>
 </html>
+```
