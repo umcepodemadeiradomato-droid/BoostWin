@@ -1,13 +1,14 @@
-```html
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="icon" type="image/png" href="imagens/logo-programa.png">
+    <link rel="icon" type="image/png" href="imagens/logo-Programa.png">
 
-    <title>Sobre - BoostWin</title>
+    <title>Sobre | BoostWin™</title>
 
     <style>
         * {
@@ -19,6 +20,7 @@
             background: #0B1729;
             color: white;
             font-family: Arial, sans-serif;
+            text-align: center;
         }
 
         header {
@@ -26,7 +28,7 @@
             align-items: center;
             justify-content: center;
             gap: 12px;
-            padding: 18px;
+            padding: 20px;
             background: #14243B;
             border-bottom: 1px solid #2563EB;
         }
@@ -40,30 +42,75 @@
         header h1 {
             margin: 0;
             color: #60A5FA;
+            font-size: 28px;
         }
 
         nav {
-            padding: 18px;
-            text-align: center;
+            padding: 15px;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 12px;
+            margin: 10px;
+            font-weight: bold;
         }
 
         nav a:hover {
             color: #60A5FA;
         }
 
-        main {
-            max-width: 750px;
-            margin: 35px auto;
-            padding: 25px;
+        .caixa {
             background: #14243B;
             border: 1px solid #2563EB;
             border-radius: 12px;
+            padding: 25px;
+            margin: 25px auto;
+            max-width: 700px;
+        }
+
+        .caixa h2 {
+            color: #60A5FA;
+        }
+
+        .caixa p {
+            line-height: 1.7;
+        }
+
+        .botao {
+            display: inline-block;
+            background: #2563EB;
+            color: white;
+            padding: 13px 22px;
+            border: 1px solid #60A5FA;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .botao:hover {
+            background: #1D4ED8;
+        }
+
+        footer {
+            padding: 20px;
+            color: #9CAFC8;
+        }
+
+        @media (max-width: 500px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .caixa {
+                margin: 20px 12px;
+            }
         }
     </style>
 </head>
@@ -71,7 +118,7 @@
 <body>
 
     <header>
-        <img src="imagens/logo-programa.png" alt="Logo BoostWin">
+        <img src="imagens/logo-Programa.png" alt="Logo BoostWin">
         <h1>BoostWin™</h1>
     </header>
 
@@ -82,21 +129,67 @@
     </nav>
 
     <main>
-        <h2>Sobre o BoostWin</h2>
 
-        <p>O BoostWin é um projeto desenvolvido pela BoostWin Team.</p>
+        <div class="caixa">
+            <h1>Sobre o BoostWin™</h1>
 
-        <p>
-            Nosso objetivo é oferecer ferramentas de diagnóstico,
-            informações e recomendações para computadores Windows.
-        </p>
+            <p>
+                O BoostWin é um projeto desenvolvido para oferecer
+                ferramentas de diagnóstico, limpeza e gerenciamento
+                do computador em um só lugar.
+            </p>
+        </div>
 
-        <br>
+        <div class="caixa">
+            <h2>Nossa missão</h2>
 
-        <p><strong>BoostWin 1.4</strong></p>
-        <p>Deixe seu PC voar!</p>
+            <p>
+                Criar ferramentas acessíveis e práticas para ajudar
+                usuários a conhecer melhor seus computadores e
+                gerenciar algumas de suas funções.
+            </p>
+        </div>
+
+        <div class="caixa">
+            <h2>Desenvolvimento</h2>
+
+            <p>
+                O BoostWin é desenvolvido com Python e tecnologias
+                voltadas à criação de software para Windows.
+            </p>
+
+            <p>
+                Estamos trabalhando continuamente para melhorar
+                o projeto e suas funcionalidades.
+            </p>
+        </div>
+
+        <div class="caixa">
+            <h2>Versão atual</h2>
+
+            <p><strong>BoostWin 1.5</strong></p>
+
+            <a class="botao"
+               href="downloads.html">
+                Ir para Downloads
+            </a>
+        </div>
+
+        <div class="caixa">
+            <h2>Equipe</h2>
+
+            <p>
+                Desenvolvido por BoostWin Team.
+            </p>
+
+            <p>Feito no Brasil 🇧🇷</p>
+        </div>
+
     </main>
+
+    <footer>
+        © 2026 BoostWin Team
+    </footer>
 
 </body>
 </html>
-```
