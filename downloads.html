@@ -1,17 +1,14 @@
 
-
-
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="imagens/logo-programa.png">
 
+    <link rel="icon" type="image/png" href="imagens/logo-Programa.png">
 
-    <title>Downloads | BoostWin</title>
-
-    <link rel="icon" href="Site/Logo-Programa.png">
+    <title>Downloads | BoostWin™</title>
 
     <style>
         * {
@@ -20,174 +17,176 @@
 
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
             background: #0B1729;
             color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
         }
 
         header {
-            background: #14243B;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
             padding: 20px;
-            text-align: center;
-            border-bottom: 1px solid #263b58;
+            background: #14243B;
+            border-bottom: 1px solid #2563EB;
         }
 
         header img {
-            width: 75px;
-            height: 75px;
+            width: 55px;
+            height: 55px;
             object-fit: contain;
         }
 
         header h1 {
-            margin: 10px 0 5px;
+            margin: 0;
             color: #60A5FA;
+            font-size: 28px;
         }
 
         nav {
-            margin-top: 15px;
+            padding: 15px;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 0 12px;
+            margin: 10px;
+            font-weight: bold;
         }
 
         nav a:hover {
             color: #60A5FA;
         }
 
-        main {
-            max-width: 850px;
-            margin: 50px auto;
-            padding: 20px;
-        }
-
-        .intro {
-            text-align: center;
-            margin-bottom: 35px;
-        }
-
-        .intro h2 {
-            font-size: 30px;
-            color: #60A5FA;
-        }
-
-        .download-card {
+        .caixa {
             background: #14243B;
-            border: 1px solid #263b58;
+            border: 1px solid #2563EB;
             border-radius: 12px;
-            padding: 30px;
-            margin-bottom: 25px;
-            text-align: center;
+            padding: 25px;
+            margin: 25px auto;
+            max-width: 700px;
         }
 
-        .download-card h3 {
-            font-size: 24px;
-            margin-top: 0;
-        }
-
-        .version {
+        .caixa h2 {
             color: #60A5FA;
-            font-weight: bold;
         }
 
         .download-btn {
             display: inline-block;
-            margin-top: 20px;
-            padding: 14px 28px;
             background: #2563EB;
             color: white;
+            padding: 13px 22px;
+            border: 1px solid #60A5FA;
+            border-radius: 8px;
             text-decoration: none;
             font-weight: bold;
-            border-radius: 8px;
             transition: 0.2s;
         }
 
         .download-btn:hover {
             background: #1D4ED8;
-            transform: translateY(-2px);
         }
 
-        .notice {
-            color: #B8C7DC;
+        .aviso {
+            color: #9CAFC8;
             font-size: 14px;
-            margin-top: 20px;
+            margin-top: 18px;
         }
 
         footer {
-            text-align: center;
-            padding: 25px;
+            padding: 20px;
             color: #9CAFC8;
-            background: #14243B;
-            margin-top: 50px;
+        }
+
+        @media (max-width: 500px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .caixa {
+                margin: 20px 12px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-<header>
-    <img src="imagens/logo-programa.png" alt="Logo BoostWin">
-    <h1>BoostWin™</h1>
-    <p>Deixe seu PC voar!</p>
+    <header>
+        <img src="imagens/logo-Programa.png" alt="Logo BoostWin">
+        <h1>BoostWin™</h1>
+    </header>
 
     <nav>
         <a href="index.html">Início</a>
         <a href="downloads.html">Downloads</a>
         <a href="sobre.html">Sobre</a>
     </nav>
-</header>
 
-<main>
+    <main>
 
-    <section class="intro">
-        <h2>Central de Downloads</h2>
-        <p>Baixe o BoostWin e conheça nossas ferramentas.</p>
-    </section>
+        <div class="caixa">
+            <h1>Central de Downloads</h1>
 
-    <section class="download-card">
-        <h3>BoostWin 1.5</h3>
+            <p>
+                Encontre aqui as versões disponíveis do BoostWin.
+            </p>
+        </div>
 
-        <p class="version">Versão mais recente</p>
+        <div class="caixa">
+            <h2>BoostWin 1.5</h2>
 
-        <p>
-            Baixe a versão 1.5 do BoostWin para Windows.
-        </p>
+            <p>
+                A versão mais recente do BoostWin!
+            </p>
 
-        <a
-            href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases/download/v1.5.0/BoostWin.exe"
-            class="download-btn">
-            Baixar BoostWin 1.5
-        </a>
+            <p>
+                Ferramentas de diagnóstico e gerenciamento
+                para seu computador.
+            </p>
 
-        <p class="notice">
-            Download disponibilizado pelo GitHub Releases.
-        </p>
-    </section>
+            <br>
 
-    <section class="download-card">
-        <h3>Precisa de ajuda?</h3>
+            <a class="download-btn"
+               href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases/download/v1.5.0/BoostWin.exe">
+                Baixar BoostWin 1.5
+            </a>
 
-        <p>
-            Consulte o repositório oficial do BoostWin.
-        </p>
+            <p class="aviso">
+                Instalador disponibilizado pelo GitHub Releases.
+            </p>
+        </div>
 
-        <a
-            href="https://github.com/umcepodemadeiradomato-droid/BoostWin"
-            class="download-btn"
-            target="_blank"
-            rel="noopener noreferrer">
-            Acessar GitHub
-        </a>
-    </section>
+        <div class="caixa">
+            <h2>Projeto BoostWin</h2>
 
-</main>
+            <p>
+                Acompanhe o desenvolvimento e as novidades
+                do projeto no GitHub.
+            </p>
 
-<footer>
-    <p>© 2026 BoostWin Team</p>
-    <p>Feito no Brasil 🇧🇷</p>
-</footer>
+            <a class="download-btn"
+               href="https://github.com/umcepodemadeiradomato-droid/BoostWin"
+               target="_blank"
+               rel="noopener noreferrer">
+                Acessar GitHub
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>BoostWin Team</p>
+        <p>Feito no Brasil 🇧🇷</p>
+        <p>© 2026 BoostWin™</p>
+    </footer>
 
 </body>
 </html>
