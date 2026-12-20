@@ -1,163 +1,193 @@
-```html
+
+
+
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="imagens/logo-programa.png">
 
-    <link rel="icon" type="image/png" href="imagens/logo-programa.png">
 
-    <title>Downloads - BoostWin</title>
+    <title>Downloads | BoostWin</title>
+
+    <link rel="icon" href="imagens/logo-programa.png">
 
     <style>
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
         body {
+            margin: 0;
+            font-family: Arial, sans-serif;
             background: #0B1729;
             color: white;
-            font-family: Arial, sans-serif;
         }
 
-        .sidebar {
-            width: 240px;
-            min-height: 100vh;
+        header {
             background: #14243B;
-            position: fixed;
-            left: 0;
-            top: 0;
-            padding: 25px;
-            border-right: 1px solid #2563EB;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #263b58;
         }
 
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: #60A5FA;
-            font-size: 22px;
-            font-weight: bold;
-            margin-bottom: 40px;
-        }
-
-        .logo img {
-            width: 45px;
-            height: 45px;
+        header img {
+            width: 75px;
+            height: 75px;
             object-fit: contain;
         }
 
-        .menu-btn {
-            display: block;
-            width: 100%;
-            padding: 13px;
-            margin-bottom: 12px;
-            background: #1E3A5F;
+        header h1 {
+            margin: 10px 0 5px;
+            color: #60A5FA;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
             color: white;
-            border: 1px solid #2563EB;
-            border-radius: 8px;
-            font-size: 15px;
             text-decoration: none;
+            margin: 0 12px;
+        }
+
+        nav a:hover {
+            color: #60A5FA;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .intro h2 {
+            font-size: 30px;
+            color: #60A5FA;
+        }
+
+        .download-card {
+            background: #14243B;
+            border: 1px solid #263b58;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
             text-align: center;
         }
 
-        .menu-btn:hover {
-            background: #2563EB;
+        .download-card h3 {
+            font-size: 24px;
+            margin-top: 0;
         }
 
-        .main {
-            margin-left: 240px;
-            padding: 35px;
+        .version {
+            color: #60A5FA;
+            font-weight: bold;
         }
 
-        h1 {
-            margin-bottom: 12px;
-        }
-
-        h2 {
-            margin-bottom: 15px;
-        }
-
-        .card {
-            background: #14243B;
-            border: 1px solid #2563EB;
-            border-radius: 12px;
-            padding: 22px;
-            margin: 20px 0;
-            max-width: 650px;
-        }
-
-        .boost-btn {
+        .download-btn {
             display: inline-block;
+            margin-top: 20px;
+            padding: 14px 28px;
             background: #2563EB;
             color: white;
-            border: 1px solid #60A5FA;
-            border-radius: 8px;
-            padding: 14px 30px;
-            font-size: 16px;
-            font-weight: bold;
             text-decoration: none;
-            cursor: pointer;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: 0.2s;
         }
 
-        .boost-btn:hover {
+        .download-btn:hover {
             background: #1D4ED8;
+            transform: translateY(-2px);
         }
 
-        @media (max-width: 700px) {
-            .sidebar {
-                width: 100%;
-                min-height: auto;
-                position: relative;
-            }
+        .notice {
+            color: #B8C7DC;
+            font-size: 14px;
+            margin-top: 20px;
+        }
 
-            .main {
-                margin-left: 0;
-                padding: 20px;
-            }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #9CAFC8;
+            background: #14243B;
+            margin-top: 50px;
         }
     </style>
 </head>
 
 <body>
 
-    <div class="sidebar">
+<header>
+    <img src="imagens/logo-programa.png" alt="Logo BoostWin">
+    <h1>BoostWin™</h1>
+    <p>Deixe seu PC voar!</p>
 
-        <div class="logo">
-            <img src="imagens/logo-programa.png" alt="Logo BoostWin">
-            <span>BoostWin™</span>
-        </div>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="downloads.html">Downloads</a>
+        <a href="sobre.html">Sobre</a>
+    </nav>
+</header>
 
-        <a class="menu-btn" href="index.html">Início</a>
-        <a class="menu-btn" href="downloads.html">Downloads</a>
-        <a class="menu-btn" href="sobre.html">Sobre</a>
+<main>
 
-    </div>
+    <section class="intro">
+        <h2>Central de Downloads</h2>
+        <p>Baixe o BoostWin e conheça nossas ferramentas.</p>
+    </section>
 
-    <main class="main">
+    <section class="download-card">
+        <h3>BoostWin 1.5</h3>
 
-        <h1>Downloads</h1>
+        <p class="version">Versão mais recente</p>
 
-        <p>Escolha a versão do BoostWin que deseja instalar.</p>
+        <p>
+            Baixe a versão 1.5 do BoostWin para Windows.
+        </p>
 
-        
-        <div class="card">
-            <h2>BoostWin 1.4</h2>
-            <p>Diagnóstico e recomendações inteligentes.</p>
-            <br>
+        <a
+            href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases/download/v1.5.0/BoostWin.exe"
+            class="download-btn">
+            Baixar BoostWin 1.5
+        </a>
 
-            <a class="boost-btn"
-               href="downloads/BoostWin-Setup.exe"
-               download>
-                Baixar versão 1.4
-            </a>
-        </div>
+        <p class="notice">
+            Download disponibilizado pelo GitHub Releases.
+        </p>
+    </section>
 
-    </main>
+    <section class="download-card">
+        <h3>Precisa de ajuda?</h3>
+
+        <p>
+            Consulte o repositório oficial do BoostWin.
+        </p>
+
+        <a
+            href="https://github.com/umcepodemadeiradomato-droid/BoostWin"
+            class="download-btn"
+            target="_blank"
+            rel="noopener noreferrer">
+            Acessar GitHub
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 BoostWin Team</p>
+    <p>Feito no Brasil 🇧🇷</p>
+</footer>
 
 </body>
 </html>
-```
