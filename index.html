@@ -154,6 +154,44 @@
                 margin: 20px 12px;
             }
         }
+        .pix-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    max-width: 430px;
+    margin: 25px auto 0;
+}
+
+.pix-button {
+    display: block;
+    background: #820AD1;
+    color: white;
+    padding: 16px 10px;
+    border-radius: 8px;
+    border: 1px solid #A855F7;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+.pix-button:hover {
+    background: #6900AA;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 480px) {
+    .pix-grid {
+        gap: 10px;
+    }
+
+    .pix-button {
+        padding: 15px 5px;
+        font-size: 14px;
+    }
+}
     </style>
 </head>
 
@@ -232,33 +270,59 @@
 
     <!-- CONTRIBUIÇÃO PIX -->
 
-    <section class="pix-container">
+  <section class="pix-container">
+    <h2>☕ Apoie o BoostWin</h2>
 
-        <h2>☕ Apoie o BoostWin</h2>
+    <p>Gostou do projeto? Ajude a manter o desenvolvimento!</p>
 
-        <p>
-            Gostou do projeto?
-            Ajude a manter o desenvolvimento!
-        </p>
+    <p class="aviso">
+        Escolha o valor da sua contribuição voluntária.
+    </p>
 
-        <p class="aviso">
-            Contribuição voluntária de R$ 5,00.
-        </p>
+    <div class="pix-grid">
+
+        <button class="pix-button" onclick="copiarPix('00020126580014BR.GOV.BCB.PIX0136ec7996c0-5d12-483c-9156-c1d0f42656bb52040000530398654042.005802BR5925Samuel de Souza Santos Mo6009SAO PAULO62140510RinycR5qQQ6304D0EA')">
+            Copiar Pix<br>R$ 2,00
+        </button>
 
         <a
             href="https://nubank.com.br/cobrar/658ri4/6b285d28-67b1-4881-b314-09a334e648c2"
             target="_blank"
             rel="noopener noreferrer"
-            class="pix-button">
-
-            Contribuir com R$ 5,00 via Pix
-
+            class="pix-button"
+        >
+            Contribuir<br>R$ 5,00
         </a>
 
-    </section>
+        <button class="pix-button" onclick="copiarPix('00020126580014BR.GOV.BCB.PIX0136ec7996c0-5d12-483c-9156-c1d0f42656bb520400005303986540510.005802BR5925Samuel de Souza Santos Mo6009SAO PAULO62140510BKDycVUjhh63044CAE')">
+            Copiar Pix<br>R$ 10,00
+        </button>
 
+        <button class="pix-button" onclick="copiarPix('00020126580014BR.GOV.BCB.PIX0136ec7996c0-5d12-483c-9156-c1d0f42656bb520400005303986540520.005802BR5925Samuel de Souza Santos Mo6009SAO PAULO62140510RpIJNxQvEg6304F3DF')">
+            Copiar Pix<br>R$ 20,00
+        </button>
+
+    </div>
+</section>
 </main>
+<script>
+async function copiarPix(codigo) {
+    try {
+        await navigator.clipboard.writeText(codigo);
 
+        alert(
+            "Código Pix copiado com sucesso!\n\n" +
+            "Abra o aplicativo do seu banco e cole o código."
+        );
+
+    } catch (erro) {
+        alert(
+            "Não foi possível copiar automaticamente.\n" +
+            "Verifique se o site está aberto em uma conexão segura (HTTPS)."
+        );
+    }
+}
+</script>
 <footer>
     <p>BoostWin Team</p>
     <p>Feito no Brasil 🇧🇷</p>
