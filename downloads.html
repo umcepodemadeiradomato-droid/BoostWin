@@ -10,7 +10,9 @@
     <title>Downloads | BoostWin™</title>
 
     <style>
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
 
         body {
             margin: 0;
@@ -42,7 +44,9 @@
             font-size: 28px;
         }
 
-        nav { padding: 15px; }
+        nav {
+            padding: 15px;
+        }
 
         nav a {
             color: white;
@@ -51,7 +55,9 @@
             font-weight: bold;
         }
 
-        nav a:hover { color: #60A5FA; }
+        nav a:hover {
+            color: #60A5FA;
+        }
 
         .caixa {
             background: #14243B;
@@ -62,7 +68,9 @@
             max-width: 700px;
         }
 
-        .caixa h2 { color: #60A5FA; }
+        .caixa h2 {
+            color: #60A5FA;
+        }
 
         .download-btn {
             display: inline-block;
@@ -76,12 +84,45 @@
             transition: 0.2s;
         }
 
-        .download-btn:hover { background: #1D4ED8; }
+        .download-btn:hover {
+            background: #1D4ED8;
+            transform: translateY(-2px);
+        }
 
         .aviso {
             color: #9CAFC8;
             font-size: 14px;
             margin-top: 18px;
+        }
+
+        .preco {
+            font-size: 35px;
+            font-weight: bold;
+            color: #60A5FA;
+            margin: 20px 0;
+        }
+
+        .destaque {
+            border: 2px solid #60A5FA;
+            background: linear-gradient(145deg, #14243B, #102D50);
+        }
+
+        .etiqueta {
+            display: inline-block;
+            background: #2563EB;
+            color: white;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .recursos {
+            text-align: left;
+            max-width: 420px;
+            margin: 20px auto;
+            line-height: 2;
         }
 
         footer {
@@ -90,14 +131,18 @@
         }
 
         @media (max-width: 500px) {
-            header h1 { font-size: 23px; }
+            header h1 {
+                font-size: 23px;
+            }
 
             nav a {
                 display: inline-block;
                 margin: 8px;
             }
 
-            .caixa { margin: 20px 12px; }
+            .caixa {
+                margin: 20px 12px;
+            }
         }
     </style>
 </head>
@@ -121,54 +166,124 @@
         <h1>Central de Downloads</h1>
 
         <p>
-            Encontre aqui as versões disponíveis do BoostWin.
+            Encontre aqui as versões disponíveis
+            dos programas desenvolvidos pela BoostWin Team.
         </p>
     </div>
+
+    <!-- BOOSTWIN X 10.0 -->
+
+    <div class="caixa destaque">
+
+        <span class="etiqueta">NOVA GERAÇÃO</span>
+
+        <h2>🚀 BoostWin X 10.0</h2>
+
+        <p>
+            Uma nova geração de ferramentas para
+            diagnóstico, monitoramento e manutenção do Windows.
+        </p>
+
+        <div class="preco">
+            R$ 2,00
+        </div>
+
+        <h3>O que está incluído?</h3>
+
+        <div class="recursos">
+            <p>🖥️ Monitoramento de CPU, RAM e disco</p>
+            <p>📊 Diagnóstico do computador</p>
+            <p>🌐 Diagnóstico de rede</p>
+            <p>⚡ Análise de desempenho</p>
+            <p>🧹 Ferramentas de limpeza</p>
+            <p>🛡️ Informações de segurança do Windows</p>
+            <p>📁 Histórico e configurações</p>
+            <p>🎨 Interface Dark e Light</p>
+        </div>
+
+        <a class="download-btn"
+           href="#compra">
+            Conhecer o produto
+        </a>
+
+        <p class="aviso">
+            Compatibilidade: Windows 64 bits.
+            Consulte os requisitos antes da instalação.
+        </p>
+
+        <p class="aviso">
+            Versão 10.0 | BoostWin Team
+        </p>
+
+    </div>
+
+    <!-- COMPRA -->
+
+    <div class="caixa" id="compra">
+
+        <h2>Adquirir BoostWin X</h2>
+
+        <p>
+            O BoostWin X 10.0 está sendo preparado
+            para disponibilização na nossa loja.
+        </p>
+
+        <p class="preco">R$ 2,00</p>
+
+        <p class="aviso">
+            A compra ainda não está habilitada.
+            Aguarde a configuração oficial do pagamento.
+        </p>
+
+    </div>
+
     <!-- BOOSTWIN 2.0 -->
-<div class="caixa">
-    <h2>BoostWin 2.0 | Nova Geração</h2>
 
-    <p>A maior evolução do BoostWin!</p>
+    <div class="caixa">
 
-    <a class="download-btn"
-       href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases">
-        Baixar BoostWin 2.0
-    </a>
+        <h2>BoostWin 2.0 | Nova Geração</h2>
 
-    <p class="aviso">
-        Confira o lançamento no GitHub Releases.
-    </p>
-</div>
-     
+        <p>
+            A maior evolução do BoostWin até então!
+        </p>
 
-<!-- BOOSTWIN 1.9 -->
-<div class="caixa">
-    <h2>BoostWin 1.9 | Dark Edition - Light Edition</h2>
+        <a class="download-btn"
+           href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases">
+            Baixar BoostWin 2.0
+        </a>
 
-    <p>A evolução continua!</p>
+        <p class="aviso">
+            Confira os lançamentos no GitHub Releases.
+        </p>
 
-    <p>
-        Monitoramento do sistema, velocímetros de CPU,
-        memória e disco, diagnóstico de rede,
-        ferramentas do Windows e muito mais.
-    </p>
+    </div>
 
-    <a class="download-btn"
-       href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases">
-        Baixar BoostWin 1.9
-    </a>
+    <!-- BOOSTWIN 1.9 -->
 
-    <p class="aviso">
-        Versão disponível.
-    </p>
-</div>
+    <div class="caixa">
 
+        <h2>BoostWin 1.9 | Dark Edition - Light Edition</h2>
+
+        <p>
+            Monitoramento do sistema, velocímetros de CPU,
+            memória e disco, diagnóstico de rede
+            e ferramentas do Windows.
+        </p>
+
+        <a class="download-btn"
+           href="https://github.com/umcepodemadeiradomato-droid/BoostWin/releases">
+            Baixar BoostWin 1.9
+        </a>
+
+        <p class="aviso">Versão disponível.</p>
+
+    </div>
 
     <!-- BOOSTWIN 1.7 -->
-    <div class="caixa">
-        <h2>BoostWin 1.7 | Dark Edition - White Edition</h2>
 
-        <p>Uma nova evolução do BoostWin!</p>
+    <div class="caixa">
+
+        <h2>BoostWin 1.7 | Dark Edition - White Edition</h2>
 
         <p>
             Nova identidade visual, tema escuro,
@@ -180,13 +295,14 @@
             Acessar lançamento
         </a>
 
-        <p class="aviso">
-           Versão disponível.
-        </p>
+        <p class="aviso">Versão disponível.</p>
+
     </div>
 
     <!-- BOOSTWIN BASIC 1.0 -->
+
     <div class="caixa">
+
         <h2>BoostWin Basic 1.0</h2>
 
         <p>
@@ -194,9 +310,9 @@
         </p>
 
         <p>
-            Uma edição independente do BoostWin,
-            com ferramentas de diagnóstico, gerenciamento
-            e acesso rápido aos recursos do sistema.
+            Uma edição independente com ferramentas
+            de diagnóstico, gerenciamento e acesso
+            rápido aos recursos do sistema.
         </p>
 
         <a class="download-btn"
@@ -207,19 +323,18 @@
         <p class="aviso">
             Edição Basic | Versão 1.0
         </p>
+
     </div>
 
     <!-- BOOSTWIN 1.6 -->
+
     <div class="caixa">
+
         <h2>BoostWin 1.6</h2>
 
         <p>
-            A próxima evolução do BoostWin!
-        </p>
-
-        <p>
-            Novidades na otimização automática,
-            análise do computador e gerenciamento do Windows.
+            Ferramentas de otimização, análise
+            do computador e gerenciamento do Windows.
         </p>
 
         <a class="download-btn"
@@ -227,16 +342,15 @@
             Baixar BoostWin 1.6
         </a>
 
-        <p class="aviso">
-            Versão disponível.
-        </p>
+        <p class="aviso">Versão disponível.</p>
+
     </div>
 
     <!-- BOOSTWIN 1.5 -->
-    <div class="caixa">
-        <h2>BoostWin 1.5</h2>
 
-        <p>Versão disponível para download.</p>
+    <div class="caixa">
+
+        <h2>BoostWin 1.5</h2>
 
         <p>
             Ferramentas de diagnóstico e gerenciamento
@@ -248,13 +362,14 @@
             Baixar BoostWin 1.5
         </a>
 
-        <p class="aviso">
-            Sem suporte.
-        </p>
+        <p class="aviso">Sem suporte.</p>
+
     </div>
 
     <!-- PROJETO -->
+
     <div class="caixa">
+
         <h2>Projeto BoostWin</h2>
 
         <p>
@@ -268,6 +383,7 @@
            rel="noopener noreferrer">
             Acessar GitHub
         </a>
+
     </div>
 
 </main>
@@ -280,4 +396,3 @@
 
 </body>
 </html>
-
