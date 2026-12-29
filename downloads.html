@@ -1,120 +1,191 @@
-
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pagamento | BoostWin X</title>
+
+    <link rel="icon" type="image/png" href="Logo-Principal.png">
+
+    <title>Downloads | BoostWin™</title>
 
     <style>
-        * { box-sizing: border-box; }
+        * {
+            box-sizing: border-box;
+        }
 
         body {
             margin: 0;
-            padding: 25px;
             background: #0B1729;
             color: white;
             font-family: Arial, sans-serif;
             text-align: center;
         }
 
-        .caixa {
-            max-width: 450px;
-            margin: 40px auto;
-            padding: 25px;
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 20px;
             background: #14243B;
-            border: 1px solid #2563EB;
-            border-radius: 15px;
+            border-bottom: 1px solid #2563EB;
         }
 
-        h1, h2 { color: #60A5FA; }
+        header img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
 
-        .preco {
-            font-size: 36px;
+        header h1 {
+            margin: 0;
+            color: #60A5FA;
+            font-size: 28px;
+        }
+
+        nav {
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
             font-weight: bold;
+        }
+
+        nav a:hover {
             color: #60A5FA;
         }
 
-        .qr {
-            width: 250px;
-            max-width: 100%;
-            background: white;
-            padding: 10px;
-            border-radius: 10px;
+        .caixa {
+            background: #14243B;
+            border: 1px solid #2563EB;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 25px auto;
+            max-width: 700px;
         }
 
-        button {
-            display: block;
-            width: 100%;
-            padding: 14px;
-            margin-top: 15px;
+        .caixa h2 {
+            color: #60A5FA;
+        }
+
+        .download-btn {
+            display: inline-block;
             background: #2563EB;
             color: white;
+            padding: 13px 22px;
             border: 1px solid #60A5FA;
             border-radius: 8px;
+            text-decoration: none;
             font-weight: bold;
-            cursor: pointer;
+            transition: 0.2s;
         }
 
-        button:hover { background: #1D4ED8; }
+        .download-btn:hover {
+            background: #1D4ED8;
+            transform: translateY(-2px);
+        }
 
         .aviso {
             color: #9CAFC8;
-            font-size: 13px;
-            line-height: 1.6;
+            font-size: 14px;
+            margin-top: 18px;
         }
 
-        a { color: #60A5FA; }
+        .preco {
+            font-size: 35px;
+            font-weight: bold;
+            color: #60A5FA;
+            margin: 20px 0;
+        }
+
+        .destaque {
+            border: 2px solid #60A5FA;
+            background: linear-gradient(145deg, #14243B, #102D50);
+        }
+
+        .etiqueta {
+            display: inline-block;
+            background: #2563EB;
+            color: white;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .recursos {
+            text-align: left;
+            max-width: 420px;
+            margin: 20px auto;
+            line-height: 2;
+        }
+
+        .em-breve {
+            display: inline-block;
+            padding: 13px 22px;
+            background: #26364D;
+            color: #93C5FD;
+            border: 1px solid #60A5FA;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: not-allowed;
+        }
+
+        footer {
+            padding: 20px;
+            color: #9CAFC8;
+        }
+
+        @media (max-width: 500px) {
+            header h1 {
+                font-size: 23px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .caixa {
+                margin: 20px 12px;
+            }
+        }
     </style>
 </head>
 
 <body>
 
-<div class="caixa">
-    <h1>BoostWin Team</h1>
-    <h2>BoostWin X 10.0</h2>
+<header>
+    <img src="Logo-Principal.png" alt="Logo BoostWin">
+    <h1>BoostWin™</h1>
+</header>
 
-    <p>Pagamento via Pix</p>
-    <div class="preco">R$ 2,00</div>
+<nav>
+    <a href="index.html">Início</a>
+    <a href="downloads.html">Downloads</a>
+    <a href="sobre.html">Sobre</a>
+</nav>
 
-    <p>Escaneie o QR Code:</p>
+<main>
 
-    <img class="qr"
-         src="pix-boostwin.png"
-         alt="QR Code Pix">
+    <div class="caixa">
+        <h1>Central de Downloads</h1>
 
-    <button onclick="copiarPix()">
-        📋 Copiar código Pix
-    </button>
+        <p>
+            Encontre aqui as versões disponíveis
+            dos programas desenvolvidos pela BoostWin Team.
+        </p>
+    </div>
 
-    <p id="mensagem" class="aviso">
-        Ou copie o código e cole no aplicativo do seu banco.
-    </p>
+    <!-- BOOSTWIN X 10.0 -->
 
-    <p class="aviso">
-        Confira o nome e os dados do recebedor antes de pagar.
-    </p>
+    <div class="caixa destaque">
 
-    <p>Obrigado por apoiar a BoostWin Team! 🇧🇷</p>
+        <span class="etiqueta">NOVA GERAÇÃO</span>
 
-    <a href="downloads.html">Voltar aos downloads</a>
-</div>
-
-<script>
-const codigoPix = "00020126580014BR.GOV.BCB.PIX0136ec7996c0-5d12-483c-9156-c1d0f42656bb52040000530398654042.005802BR5925Samuel de Souza Santos Mo6009SAO PAULO62140510IZ1f89U6oE630429A4";
-
-async function copiarPix() {
-    const mensagem = document.getElementById("mensagem");
-
-    try {
-        await navigator.clipboard.writeText(codigoPix);
-        mensagem.textContent = "Código Pix copiado!";
-    } catch (erro) {
-        mensagem.textContent =
-            "Não foi possível copiar automaticamente. Tente em um navegador seguro.";
-    }
-}
-</script>
-
-</body>
-</html>
+        <h
